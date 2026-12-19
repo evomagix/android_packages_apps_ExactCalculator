@@ -5,13 +5,13 @@
 -->
 <resources>
 
-    <!-- Display background -->
-    <color name="history_background_color">@color/material_dynamic_neutral30</color>
-    <color name="display_background_color">@color/material_dynamic_neutral20</color>
+    <!-- Display background (Pure AMOLED) -->
+    <color name="history_background_color">#0D0D0D</color>
+    <color name="display_background_color">#000000</color>
 
     <!-- Display text -->
     <color name="display_formula_text_color">@color/material_dynamic_neutral90</color>
-    <color name="display_result_text_color">@color/material_dynamic_neutral70</color>
-    <color name="display_result_exponent_text_color">@color/material_dynamic_secondary60</color>
+    <color name="display_result_text_color">@android:color/system_accent1_200</color>
+    <color name="display_result_exponent_text_color">@android:color/system_accent1_200</color>
 
 </resources>
