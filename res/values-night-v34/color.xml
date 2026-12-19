@@ -5,9 +5,9 @@
 -->
 <resources>
 
-    <!-- Display background (Pure AMOLED) -->
-    <color name="history_background_color">#0D0D0D</color>
-    <color name="display_background_color">#000000</color>
+    <!-- Display background (Elevated dark card over Pure AMOLED keypad) -->
+    <color name="history_background_color">#0B0D11</color>
+    <color name="display_background_color">#111318</color>
 
     <!-- Display text -->
     <color name="display_formula_text_color">@android:color/system_on_surface_dark</color>
